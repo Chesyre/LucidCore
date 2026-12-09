@@ -2,6 +2,54 @@
 
 What changed in each version of LucidCore. The plugin file of each version is on the [Releases](https://github.com/Chesyre/LucidCore/releases) page.
 
+## 2.0.0 - 2026-12-09
+
+### Plans
+
+- Simpler, more generous plans: Seerr requests are now unlimited on every plan, and Free and Plus get more LucidTop rows. See [Pricing](https://lucidcore.tv/pricing)
+- A credit spent once the month’s LucidFlow sorts run out now adds 50 sorts
+
+### LucidTop
+
+- LucidTop rows are now real Emby home screen rows: each person adds, moves and sets them in Emby’s own home screen editor, or you do it for them in the new Home screens editor. Your 1.4 rows move over by themselves
+- Rows follow the libraries, filters and display settings chosen in Emby’s editor
+- Ready-made home screens for each plan to start from, and presets of your own
+- New rows: Popular Anime and For the Family, and with Plus: Because You Watched, Watch History, Events through the year, Trending to Request and Recommended to Request
+- Events comes with Valentine’s Day, summer holidays, Halloween and Christmas, and you can add your own
+- Trending, Popular and Top Rated show movies, series or both in one row
+- Rebuilt recommendations, more relevant on small and large libraries alike
+
+### LucidCache, new
+
+A faster Emby, with Pro and above. Each part has its own switch:
+
+- Resume positions are saved to Emby’s database once a minute instead of about every 10 seconds, so pages stay quick while people watch
+- Home screen rows are kept until something in them changes
+- Posters of new titles, home screen rows and the most opened titles are made ahead of time
+
+### Seerr requests
+
+- Two new LucidPush messages tell the person who asked when their request is available or declined. The first is on from the start
+
+### LucidFlow
+
+- Connect Seerr shows when Seerr last called, so a broken webhook is easy to spot
+
+### LucidPush
+
+- Every message shows its ID, to send it through the API
+- Opening an app counts once per device: no more double message with Emby for Android
+
+### LucidSearch
+
+- Titles written in Thai, Japanese and other scripts with marks are now found
+
+### Settings and more
+
+- A new settings page: one section per feature, a search to find any setting, and help beside the settings that need it
+- What still needs setting up shows at the top, with a link to the right place
+- Quieter logs, with more detail in Emby’s debug mode
+
 ## 1.4.1 - 2026-11-20
 
 ### LucidSearch

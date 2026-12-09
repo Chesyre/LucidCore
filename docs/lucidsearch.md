@@ -15,7 +15,7 @@ Search that finds films and shows by any of their names, in the languages you pi
 - **Results appear as you type**, and stay fast on very large libraries
 - **You choose what shows.** Turn off episodes, for example, or push movies and shows to the top
 
-![Emby search finding The Batman from the typo the batmna](images/lucidsearch-typo.webp)
+![Emby search finding Inception from the typo inceptoin](images/lucidsearch-typo.webp)
 *A typo, and the right film anyway*
 
 ## Turn it on
