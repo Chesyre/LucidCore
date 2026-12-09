@@ -58,6 +58,8 @@ Still in Overview, switch on what you want under **Features**, then restart Emby
 - [LucidFlow](lucidflow.md): describe your servers in Seerr
 - [LucidCache](lucidcache.md): works straight away
 
+Up and running? A star on [GitHub](https://github.com/Chesyre/LucidCore) helps other Emby admins find it
+
 ## Your license and your servers
 
 Each Emby server that verifies your key takes one place (see [Pricing](https://lucidcore.tv/pricing)). Users and devices are unlimited. To free a place, for example after moving Emby to a new machine, remove the old server on your [account page](https://lucidcore.tv/dashboard). *max servers limit reached* means every place is taken

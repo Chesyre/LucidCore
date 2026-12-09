@@ -117,4 +117,6 @@ Paid plans add rows, sorts, automatic updates, LucidCache and servers: see [Pric
 - A bug or an idea? [Open an issue](https://github.com/Chesyre/LucidCore/issues/new/choose). Never paste your license key in an issue
 - Your account, a payment or anything private: [contact form](https://lucidcore.tv/contact)
 
+If LucidCore makes your Emby better, a star on this repo helps other Emby admins find it
+
 <sub>Independent plugin. Not affiliated with Emby</sub>
