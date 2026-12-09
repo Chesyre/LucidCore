@@ -1,5 +1,5 @@
 <p align="center">
-  <img src=".github/assets/banner.png" alt="LucidCore: the Emby server your users will actually enjoy" width="100%">
+  <img src=".github/assets/banner.png" alt="LucidCore, a plugin for Emby: search anything, request what's missing. Search, Seerr requests, home rows, a faster Emby, request sorting and messages" width="100%">
 </p>
 
 <p align="center">
@@ -12,57 +12,109 @@
 
 # LucidCore
 
-A plugin for Emby Server. Find titles in your library, manage Seerr requests from Emby and show recommendations for each person. One plugin, nothing to install in the apps.
+**LucidCore is a plugin for Emby Server.** It adds six features to every official Emby app, on TV, phone and web, with nothing to install in the apps:
+
+- **[LucidSearch](#lucidsearch)**: finds any title by any of its names, even with a typo
+- **[Requests with Seerr](#requests-with-seerr)**: people request what you don’t have, right from Emby search
+- **[LucidTop](#lucidtop)**: home rows for each person, from recommendations to their own requests
+- **[LucidCache](#lucidcache)**: home screens and posters load faster, and the server works less
+- **[LucidFlow](#lucidflow)**: an AI sends each Seerr request to the right server
+- **[LucidPush](#lucidpush)**: messages on screen, from your rules or your own scripts
 
 **Free plan**, with a free license key and no email needed:
 
-- LucidSearch and LucidPush, unlimited
-- 5 Seerr requests and 5 LucidFlow sorts / month
-- 1 LucidTop row
+- LucidSearch, LucidPush and Seerr requests, unlimited
+- 2 standard LucidTop row kinds
+- 5 LucidFlow sorts / month
 - 1 Emby server, unlimited users and devices
 
-## Features
+## LucidSearch
 
-- **[LucidSearch](docs/lucidsearch.md): find your titles in more languages, at lightning speed.**
-  Find films and shows in your library by their alternative names, in the languages you choose. Results come from a fast index on your server.
-- **[LucidPush](docs/lucidpush.md): on-screen messages, controllable by API and rules.**
-  Pop-up messages in the Emby apps, sent by rules you set or straight from your own scripts through its API.
-- **[Seerr requests](docs/seerr-integration.md): send requests without leaving the Emby app.**
-  Search can show title information outside your library. Press the heart to send a request to your Seerr request manager.
-- **[LucidTop](docs/lucidtop.md): recommendations for each person, with TMDB integration.**
-  A Recommended for you row for each person on the home screen, plus trending and top rated rows from your own library.
-- **[LucidFlow](docs/lucidflow.md): requests sorted by AI to the right server.**
-  An AI sorts Seerr requests between your connected servers, using your descriptions. It handles requests from Emby and Seerr.
+**Find your titles in more languages, at lightning speed**
 
-## Requirements
+<p align="center">
+  <img src="docs/images/lucidsearch-typo.webp" width="800" alt="Emby search finding Inception from the typo inceptoin">
+</p>
 
-- Emby Server 4.10 or newer, on Windows or Linux (Docker included).
-- Nothing to install in the Emby apps. Only the old Emby app for Android TV is partly compatible.
-- No Emby Premiere needed: LucidCore works on its own, with or without Premiere.
+Every name a title has, in the languages you pick, from a fast index on your server · [Docs](docs/lucidsearch.md)
+
+## Requests with Seerr
+
+**Request what you don’t have and manage Seerr requests, without leaving the Emby app**
+
+<p align="center">
+  <img src="docs/images/seerr-requestables.webp" width="800" alt="Emby search results on the Requestables tab, with titles the server doesn't have yet">
+</p>
+<p align="center">
+  <img src="docs/images/seerr-title-pending.webp" width="754" alt="A title after the heart: a badge on the poster and the request waiting for approval">
+</p>
+
+Press the heart to request a title: a badge on its poster then says where it stands · [Docs](docs/seerr-integration.md)
+
+## LucidTop
+
+**Recommendations for each person, with TMDB integration**
+
+<p align="center">
+  <img src="docs/images/lucidtop-home.webp" width="800" alt="An Emby home screen with LucidTop rows: Recommended for You, Because You Watched, trending, popular and more">
+</p>
+
+Watch history, seasonal picks, trending titles to watch or to request, and each person’s requests. Recommendations and the other Plus rows come with the Plus plan · [Docs](docs/lucidtop.md)
+
+## LucidCache
+
+**A faster Emby for everyone** · with the Pro plan
+
+Resume positions, home screen rows and images, each part with its own switch · [Docs](docs/lucidcache.md)
+
+## LucidFlow
+
+**Requests sorted by AI to the right server**
+
+<p align="center">
+  <img src="docs/images/lucidflow-servers.webp" width="800" alt="LucidFlow's Servers page in the LucidCore settings, with a description for each server">
+</p>
+
+Describe each server in a sentence: LucidFlow reads it to pick where each request goes · [Docs](docs/lucidflow.md)
+
+## LucidPush
+
+**On-screen messages, controllable by API and rules**
+
+<p align="center">
+  <img src="docs/images/lucidpush-message.webp" width="800" alt="A LucidPush message over the Emby home screen">
+</p>
+
+When something happens on your server, at a set time, or when your own scripts ask · [Docs](docs/lucidpush.md)
 
 ## Install
 
-1. Download [LucidCore.dll](https://github.com/Chesyre/LucidCore/releases/latest/download/LucidCore.dll) and put it in Emby’s plugins folder.
-2. Restart Emby, then paste your license key from [lucidcore.tv](https://lucidcore.tv) in the plugin and select Verify License.
-3. Switch on the features you want, save and restart Emby.
+<img src="docs/images/plugin-menu.webp" width="220" align="right" alt="The LucidCore settings menu in Emby">
 
-The [install guide](docs/installation.md) walks you through each step, with the usual folder locations for Windows, Linux and Docker.
+Emby Server 4.10 or newer, on Windows, Linux or Docker. No Emby Premiere needed
 
-## Plans
+1. Download [LucidCore.dll](https://github.com/Chesyre/LucidCore/releases/latest/download/LucidCore.dll) and put it in Emby’s plugins folder
+2. Restart Emby
+3. In **Dashboard › Plugins › LucidCore › Overview**, paste your key from [lucidcore.tv](https://lucidcore.tv) and select **Verify License**
+4. Switch on the features you want, then restart Emby
 
-Paid plans raise the monthly allowances and the number of servers: see [Pricing](https://lucidcore.tv/pricing).
+Everything is then set in one page in Emby, one section per feature. The [install guide](docs/installation.md) gives the plugins folder for Windows, Linux and Docker
+
+Paid plans add rows, sorts, automatic updates, LucidCache and servers: see [Pricing](https://lucidcore.tv/pricing)
+
+<br clear="right">
 
 ## Your library
 
-- **Never touched:** no files, Emby metadata or database entries are edited. Switch a feature off and Emby works as before.
-- **Stays on your server:** lucidcore.tv does not receive your watch history or library list. Seerr and LucidFlow use the data explained in their docs.
-- LucidCore doesn’t provide films or shows: use it with content you have the right to use.
+- **Emby’s database stays clean:** no title, metadata or table added or changed, and your media files are never touched. LucidCore keeps its data in its own files
+- **Your data stays home:** lucidcore.tv never receives your watch history or the list of your library. Seerr and LucidFlow use only what their docs explain
+- LucidCore doesn’t provide films or shows: use it with content you have the right to use
 
 ## Help
 
-- [Troubleshooting](docs/troubleshooting.md): the most common problems, feature by feature.
-- [FAQ](https://lucidcore.tv/faq): compatibility, plans, privacy.
-- Found a bug or have an idea? [Open an issue](https://github.com/Chesyre/LucidCore/issues/new/choose). Never paste your license key in an issue.
-- Your account, a payment or anything private: [contact form](https://lucidcore.tv/contact).
+- [Troubleshooting](docs/troubleshooting.md): the most common problems, feature by feature
+- [FAQ](https://lucidcore.tv/faq): compatibility, plans, privacy
+- A bug or an idea? [Open an issue](https://github.com/Chesyre/LucidCore/issues/new/choose). Never paste your license key in an issue
+- Your account, a payment or anything private: [contact form](https://lucidcore.tv/contact)
 
-Independent plugin. Not affiliated with Emby.
+<sub>Independent plugin. Not affiliated with Emby</sub>
