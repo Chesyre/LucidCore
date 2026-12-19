@@ -69,6 +69,8 @@ Type one in **Custom title** of a Dynamic Media row, as shown in [On the home sc
 
 - **Name on the home screen**: The default title above the row, in any language
 - **Titles in the row** (20 or 30): How many titles the row shows
+- **Newest first** (Off): Popular only: the most recent of its popular titles first
+- **Leave out Trending titles** (Off): Popular only: without the titles Trending This Week and Trending Today show
 - **Pages of results to check** (10): Raise it on a small library if TMDB rows stay short
 - **Events**: Change everything in each event: name, dates, movies or series, the TMDB keywords and genres that pick its titles or leave them out, and which titles show first (newest, oldest, most popular or random, drawn again each time the rows refresh). Add event creates your own. Two events switched on can't share a day
 
@@ -82,6 +84,6 @@ LucidTop learns from what each person finished, favorited or gave up on, and sug
 ## Good to know
 
 > [!NOTE]
-> - Recommendations rebuild daily at 4 am, TMDB rows every 6 hours, Recently watched daily at 6 am and My requests every 15 minutes
+> - Recommended for You and Because You Watched rebuild daily at 4 am, TMDB rows every 6 hours, Recently watched daily at 6 am and My requests every 15 minutes
 > - Disabled accounts, and users who can’t see any library, don’t get the extra rows
 > - Rows show in every official Emby app

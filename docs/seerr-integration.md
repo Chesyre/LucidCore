@@ -6,7 +6,7 @@ Let people request titles you don’t have, right from Emby search. Requests go 
 
 ## What people do
 
-1. They search in Emby. Titles you don’t have appear under **Requestables**
+1. They search in Emby. Titles you don’t have appear under **Requestables**, in the last row on Android TV, or after the top results on Apple TV
 2. They open one and press the heart. A series request includes all seasons
 3. The request lands in Seerr under their name
 
@@ -30,7 +30,7 @@ Posters then show where the request stands:
 
 Declined and Failed show only to the person who asked, on the title’s page and in their [My Requests](lucidtop.md#the-rows-you-can-add) row
 
-The [Trending to Request](lucidtop.md#the-rows-you-can-add) row puts popular titles you don’t have on the home screen, ready to request, and a [LucidPush message](lucidpush.md#when-a-message-can-be-sent) tells people when what they asked for arrives
+The [Trending to Request](lucidtop.md#the-rows-you-can-add) row puts popular titles you don’t have on the home screen, ready to request, and a [LucidPush message](lucidpush.md#when-a-message-can-be-sent) tells people when what they asked for is approved or arrives
 
 LucidCore doesn’t provide films or shows: use it with content you have the right to use
 

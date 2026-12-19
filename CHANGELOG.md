@@ -2,6 +2,42 @@
 
 What changed in each version of LucidCore. The plugin file of each version is on the [Releases](https://github.com/Chesyre/LucidCore/releases) page.
 
+## 2.0.1 - 2026-12-19
+
+### LucidCache
+
+- Home screens come from the cache more often
+- Bug fixes and improvements
+
+### LucidPush
+
+- Messages can wait until the person stops watching, or until they next open an app
+- New Request approved message
+- Scheduled messages go out on time, at the interval you choose
+- Bug fixes and improvements
+
+### LucidTop
+
+- Popular can show the newest titles first and leave out the ones already in Trending
+- Filters work on every row, and the editor only offers the ones a row can use
+- Recommended for You and Because You Watched change once a night
+- Bug fixes
+
+### LucidFlow
+
+- Bug fixes
+
+### LucidSearch and Seerr
+
+- A title is always found by the name Emby shows
+- Bug fixes
+
+### General
+
+- Better support for Emby for Android TV and Apple TV
+- More reliable automatic updates
+- Settings and help updates
+
 ## 2.0.0 - 2026-12-09
 
 ### Plans

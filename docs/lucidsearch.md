@@ -9,7 +9,7 @@ Search that finds films and shows by any of their names, in the languages you pi
 ![Emby search finding the French film BAC Nord from its English title, The Stronghold](images/lucidsearch-alt.webp)
 *Typed with its English title, found under the title your library uses*
 
-- **Other titles work.** With a TMDB key, LucidSearch adds each title’s original name and translations: “肖申克的救赎” or “sen to chihiro” finds the film. Your Emby metadata is never changed
+- **Other titles work.** With a TMDB key, LucidSearch adds each title’s original name, translations and fan aliases: “肖申克的救赎”, “sen to chihiro” or “jjk” finds it. Your Emby metadata is never changed
 - **Typos are forgiven.** “avengrs” finds The Avengers
 - **Accents are optional.** “pokemon” finds Pokémon
 - **Results appear as you type**, and stay fast on very large libraries
@@ -28,7 +28,7 @@ In **Dashboard › Plugins › LucidCore › Overview**, switch on **LucidSearch
 2. Copy the **API Key**: the short one, not the long “API Read Access Token”
 3. Paste it under **TMDB** in **LucidCore › Overview**
 4. In **LucidCore › LucidSearch**, turn on **Search by titles from TMDB**
-5. In **Other languages**, list the languages people type in, as two-letter codes: `zh, en, es, ja`. Your server’s language is always included
+5. In **Other languages**, list the languages people type in, as two-letter codes: `zh, en, es, ja`. Your server’s language is always included, and `en` also brings fan aliases like “aot”
 6. Select **Apply to all titles**. On a big library it takes a while. New releases are refreshed every week after that
 
 ![The Other titles from TMDB card of LucidSearch](images/lucidsearch-tmdb-titles.webp)

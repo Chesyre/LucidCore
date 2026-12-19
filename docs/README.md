@@ -71,4 +71,5 @@ In Emby, **Dashboard › Plugins › LucidCore**: a menu on the left with Overvi
 
 ### Help
 
+- [App compatibility](compatibility.md)
 - [Troubleshooting](troubleshooting.md)

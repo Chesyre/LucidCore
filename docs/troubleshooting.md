@@ -96,8 +96,9 @@ The Seerr account behind them is an administrator or has Auto-Approve. Turn Auto
 <summary>Nobody sees my message</summary>
 
 - Check LucidPush is on under Overview → Features, Emby was restarted, and the message is on
-- The app must be open when the message is sent
-- “Item added”, “Scheduled time” and “From another app” messages need recipients: everyone or people you pick
+- The app must be open, unless the message has Keep it for people not connected
+- With Wait until playback ends, it shows once the person stops watching
+- “Item added”, “Scheduled time” and “API” messages need recipients: everyone or people you pick
 - Check the message hasn’t reached its limits
 - Use Send test to me to check it on your own screen
 

@@ -6,7 +6,7 @@ About five minutes. You need access to Emby’s files and an Emby administrator 
 
 ## Before you start
 
-- Emby Server 4.10 or newer, on Windows, Linux or Docker
+- Emby Server 4.10 or newer, on Windows, Linux or Docker. Check compatibility
 - Nothing to install in the Emby apps
 - A license key. It’s free and needs no email. Emby must reach lucidcore.tv to check it
 
@@ -58,7 +58,7 @@ Still in Overview, switch on what you want under **Features**, then restart Emby
 - [LucidFlow](lucidflow.md): describe your servers in Seerr
 - [LucidCache](lucidcache.md): works straight away
 
-Up and running? A star on [GitHub](https://github.com/Chesyre/LucidCore) helps other Emby admins find it
+Want to support the plugin? A star on [GitHub](https://github.com/Chesyre/LucidCore) helps
 
 ## Your license and your servers
 
