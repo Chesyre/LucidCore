@@ -33,10 +33,10 @@
 **Find your titles in more languages, at lightning speed**
 
 <p align="center">
-  <img src="docs/images/lucidsearch-typo.webp" width="800" alt="Emby search finding Inception from the typo inceptoin">
+  <img src="docs/images/lucidsearch-alt.webp" width="800" alt="Emby search finding the French film BAC Nord from its English title, The Stronghold">
 </p>
 
-Every name a title has, in the languages you pick, from a fast index on your server · [Docs](docs/lucidsearch.md)
+“jjk”, “sen to chihiro” or “肖申克的救赎”: every name a title has, in the languages you pick, with a free TMDB key · [Docs](docs/lucidsearch.md)
 
 ## Requests with Seerr
 
