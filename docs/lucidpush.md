@@ -28,9 +28,9 @@ Show a message in the Emby apps people have open: when something happens on your
 
 ## When a message can be sent
 
-- **User logs in**: Someone signs in
+- **User logs in**
 - **App connects**: An Emby app opens or wakes up, even if the person stayed signed in. Use “Min. minutes between two” to send it less often
-- **Playback starts**: Someone starts watching or listening
+- **Playback starts**
 - **Item added to library**: A new title arrives. Titles added together send one message
 - **Request approved**: Seerr approves someone’s request. The message goes to their open app, or waits until they open one. A ready-made rule is there, switched off
 - **Request available**: A title someone requested with Seerr arrives. The message goes to their open app, or waits until they open one. A ready-made rule is there, switched off
@@ -44,24 +44,28 @@ Add conditions on the person (name, administrator, permissions), the device or a
 
 ## Personal touches
 
-Details in curly brackets are filled in: `{User.Name}`, `{Item.Name}`, `{Device.Name}`, `{Time.Date}` and more. The editor only offers the ones the trigger has. It stays until closed, or shows as a brief notice: each app decides how long, and some show only the text
+Details in curly brackets are filled in: `{User.Name}`, `{Item.Name}`, `{Device.Name}`, `{Time.Date}` and more. The editor only offers the ones the trigger has. It stays until closed, or shows as a brief notice for a few seconds. Some apps show only the text
 
 ## Limits
 
-- **Wait until playback ends** (On): Someone watching or listening gets the message once they stop. Playback starts never waits
-- **Keep it for people not connected** (Off, on for request messages): Someone with no app open gets it when they next open one. A newer message from the same rule replaces it
+- **Wait until playback ends** (On): Playback starts never waits
+- **Keep it for people not connected** (Off, on for request messages): A newer message from the same rule replaces it
 - **Keep it for** (Blank = until shown): In days, how long a waiting message is stored before it is deleted unshown. Shown with Keep it for people not connected
 - **Max per person (total)** (Blank = no limit): Set 1 for a one-time message. Only messages shown count
-- **Max per day (whole server)** (Blank = no limit): Sends a day, all people together
-- **Min. minutes between two (per person)** (Blank = none): A pause before the same person gets it again
+- **Max per day (whole server)** (Blank = no limit)
+- **Min. minutes between two (per person)** (Blank = none)
 - **Delete this rule after** (Blank = never): In days, for temporary announcements. Its waiting messages go too
+
+## Emby’s own messages (Plus)
+
+Emby shows Server restarting, Server shutting down and Restart needed in every open app. In **LucidPush › Settings**, choose who sees each one: **Everyone**, as Emby does, **Administrators only** or **Nobody**
+
+![LucidPush › Settings](images/lucidpush-settings.webp)
+*LucidPush › Settings: the key other apps use and Emby’s messages*
 
 ## Control it by API
 
-**LucidPush → Other apps** gives a key for scripts. With it you can send a message right away (`/LucidPush/Notify`), run a saved message set to “API” (`/LucidPush/Fire`), and manage messages
-
-![LucidPush › Other apps](images/lucidpush-apps.webp)
-*Other apps: the key another app uses*
+The key in **LucidPush › Settings** is for scripts. With it you can send a message right away (`/LucidPush/Notify`), run a saved message set to “API” (`/LucidPush/Fire`), and manage messages
 
 ```
 curl -X POST "http://YOUR-EMBY:8096/LucidPush/Notify" \
@@ -82,7 +86,7 @@ Add `userIds` to send to chosen people only. The Messages list shows each messag
 > [!NOTE]
 > **Keep the key private**
 >
-> Anyone with the key can manage your messages. If it leaks, make a new one in Other apps
+> Anyone with the key can manage your messages. If it leaks, make a new one in Settings
 
 ## Good to know
 

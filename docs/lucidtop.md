@@ -44,7 +44,7 @@ The rows are normal Emby rows: each person can add, move and style them like any
 
 1. In Emby, go to **Home screen › Add › Dynamic Media** and choose Movies, Shows or both in **Type**
 2. Enter the row’s command in **Custom title**, optionally followed by a title: `lucidtop:trending 热门` shows “热门”. Without a title, LucidTop names the row
-3. Save. Sort by and Sort order are ignored: each row keeps its own order
+3. Save. Sort by and Sort order are ignored: each row keeps its own order. My Requests alone follows Date added
 
 ![Emby's home screen section editor: Dynamic Media, Movies and Shows, and the command lucidtop:recommended in Custom title](images/lucidtop-section-editor.webp)
 *In Emby: a Dynamic Media row with the command in Custom title*
@@ -68,9 +68,10 @@ Type one in **Custom title** of a Dynamic Media row, as shown in [On the home sc
 ## Row settings
 
 - **Name on the home screen**: The default title above the row, in any language
-- **Titles in the row** (20 or 30): How many titles the row shows
-- **Newest first** (Off): Popular only: the most recent of its popular titles first
-- **Leave out Trending titles** (Off): Popular only: without the titles Trending This Week and Trending Today show
+- **Titles in the row** (20 or 30)
+- **Newest first** (Off): Popular only
+- **Leave out Trending titles** (Off): Popular only
+- **Available titles only** (Off): My Requests only
 - **Pages of results to check** (10): Raise it on a small library if TMDB rows stay short
 - **Events**: Change everything in each event: name, dates, movies or series, the TMDB keywords and genres that pick its titles or leave them out, and which titles show first (newest, oldest, most popular or random, drawn again each time the rows refresh). Add event creates your own. Two events switched on can't share a day
 

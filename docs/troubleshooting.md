@@ -6,7 +6,7 @@ Start with the logs, then find your problem below
 
 ## Read the logs first
 
-In **Dashboard › Logs**, open the latest server log and search for `Lucid`. Each line names the feature and usually says what went wrong. Paste those lines when you ask for help
+In **Dashboard › Logs**, open the latest server log and search for `Lucid`. At startup, each feature says whether it’s connected to Emby, or why it’s off. Other lines name the feature and usually say what went wrong. Paste those lines when you ask for help
 
 ## LucidCore doesn’t appear in Emby
 

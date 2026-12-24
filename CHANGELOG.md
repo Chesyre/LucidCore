@@ -2,6 +2,28 @@
 
 What changed in each version of LucidCore. The plugin file of each version is on the [Releases](https://github.com/Chesyre/LucidCore/releases) page.
 
+## 2.0.2 - 2026-12-25
+
+### LucidPush
+
+- New Settings tab: your API key and, with Plus, who gets Emby's own restart and shutdown messages
+- Bug fixes and improvements
+
+### LucidTop
+
+- My Requests can show only the titles already on the server, and can be sorted by date added
+
+### Seerr
+
+- A requestable title's page shows its TMDB rating and trailer
+- Better support for Emby for Apple TV
+
+### General
+
+- Works with the Emby 4.11 betas
+- Plugin updates show in Emby's Alerts
+- Bug fixes, settings and help updates
+
 ## 2.0.1 - 2026-12-19
 
 ### LucidCache

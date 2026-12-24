@@ -43,8 +43,8 @@ In **LucidCore › LucidSearch**. If results look wrong or incomplete, select **
 
 - **Movies, TV shows, Episodes, Seasons, People, Collections, Studios** (All on): Which kinds of results appear
 - **Weight (1 to 10)**: Between equally good matches, higher numbers come first. Movies and shows start at 6, people at 4, the rest at 2
-- **Results per type** (10): How many results of each kind (1 to 500)
-- **Hide matches below (%)** (0 %): Hides weak matches. 0 shows everything
+- **Results per type** (10): 1 to 500
+- **Hide matches below (%)** (0 %): 0 shows everything
 - **Check the library when Emby starts, Follow library changes** (On): Keep search in step with your library
 
 ## Scheduled tasks

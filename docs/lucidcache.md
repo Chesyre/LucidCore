@@ -1,6 +1,6 @@
 <!-- Copied from https://lucidcore.tv/wiki/lucidcache by the site's docs export: change the site, not this file. -->
 
-# LucidCache
+# LucidCache (Pro)
 
 A faster Emby: home screens open sooner, posters show up right away and your server works less while people watch
 

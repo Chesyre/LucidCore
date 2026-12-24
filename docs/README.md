@@ -38,6 +38,8 @@ The [install guide](installation.md) has the details and the usual folder locati
 
   Pop-up messages in the Emby apps, sent by rules you set or straight from your own scripts through its API
 
+(Plus) and (Pro) mark what needs that plan or a higher one
+
 ## Where the settings live
 
 In Emby, **Dashboard › Plugins › LucidCore**: a menu on the left with Overview, one section per feature, and Help

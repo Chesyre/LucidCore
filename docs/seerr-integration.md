@@ -6,14 +6,14 @@ Let people request titles you don’t have, right from Emby search. Requests go 
 
 ## What people do
 
-1. They search in Emby. Titles you don’t have appear under **Requestables**, in the last row on Android TV, or after the top results on Apple TV
-2. They open one and press the heart. A series request includes all seasons
+1. They search in Emby. Titles you don’t have appear under **Requestables**, in the last row on Android TV and Apple TV
+2. They open one, with its TMDB rating and trailer, and press the heart. A series request includes all seasons
 3. The request lands in Seerr under their name
 
 ![Emby search results on the Requestables tab, with titles the server doesn't have yet](images/seerr-requestables.webp)
 *Search, Requestables tab: what the server doesn’t have yet*
 
-![The page of a title to request in Emby, with the heart button](images/seerr-title.webp)
+![The page of a title to request in Emby, with its rating, the Trailer button and the heart button](images/seerr-title.webp)
 *Press the heart to request it*
 
 ![The same title after the heart: a badge on the poster and the request waiting for approval](images/seerr-title-pending.webp)
@@ -21,11 +21,11 @@ Let people request titles you don’t have, right from Emby search. Requests go 
 
 Posters then show where the request stands:
 
-- **Pending**: Waiting for your approval
-- **Processing**: Approved, not in your library yet
+- **Pending**
+- **Processing**: Not in your library yet
 - **Partially available**: Some episodes are there
 - **Available**: It’s in your library
-- **Declined**: Turned down. It can be requested again
+- **Declined**: It can be requested again
 - **Failed**: Seerr couldn’t pass it on to your movie or series server. Retry it in Seerr
 
 Declined and Failed show only to the person who asked, on the title’s page and in their [My Requests](lucidtop.md#the-rows-you-can-add) row
@@ -69,9 +69,9 @@ Requests from Emby have no monthly limit. Your account page shows how many were 
 *Seerr › Posters: the badge and its preview*
 
 - **Titles shown (Requests)** (10): How many titles to request appear in search (1 to 50)
-- **Hide titles without a poster** (Off): Leaves out titles with no artwork
+- **Hide titles without a poster** (Off)
 - **Poster quality** (90): From 10 to 100. Lower loads faster on slow connections
-- **Show the badge on posters (Posters)** (On): The status badge. You can change its corner, size and opacity
+- **Show the badge on posters (Posters)** (On): You can change its corner, size and opacity
 - **Your own icons folder** (Optional): A folder with `pending.png`, `processing.png`, `partially_available.png`, `available.png`, `declined.png` and `failed.png`
 - **Wording**: Edit the text people see for each status and after a request. Back to default restores it
 
@@ -84,3 +84,4 @@ Requests from Emby have no monthly limit. Your account page shows how many were 
 > - Titles already requested or available show their status, so nobody asks twice
 > - Statuses update from Seerr every 15 minutes; change it in **Dashboard › Scheduled Tasks › Seerr**
 > - A slow Seerr can delay Requestable titles a little, and show fewer of them
+> - The rating and trailer come from TMDB through Seerr: a title without them shows neither. Emby for Android TV shows the rating as a line under the request message

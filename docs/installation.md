@@ -68,7 +68,7 @@ Each Emby server that verifies your key takes one place (see [Pricing](https://l
 
 LucidCore checks for a new version every day. Depending on your plan:
 
-- **Automatic updates:** it installs itself. Restart Emby to switch to it
+- **Automatic updates** (Plus): it installs itself and shows in Emby’s Alerts. Restart Emby to switch to it
 - **Manual updates:** Emby tells you. Download the new file here and replace the old one
 
 > [!NOTE]
